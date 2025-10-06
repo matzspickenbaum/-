@@ -1,0 +1,26 @@
+import webbrowser
+import time
+
+print("Hello, I am the Math Solver!")
+time.sleep(0.5)
+print("I can help you with Math.")
+time.sleep(0.5)
+print("I can also help you with History.")
+time.sleep(1)
+print("So, what is your problem?")
+time.sleep(1)
+
+a = input("")
+
+if a == "Math":
+    print("I will now send you to a helpful YouTube channel...")
+    time.sleep(1)
+    webbrowser.open("https://www.youtube.com/channel/UCy0FxMgGUlRnkxCoNZUNRQ
+    print("I hope this helped you!")
+if a == "History":
+    print("I will now send you to a helpful YouTube channel...")
+    time.sleep(1)
+    webbrowser.open("https://www.youtube.com/@MrWissen2go")
+    print("I hope this helped you!")
+else:
+    print("Sorry, I can only help with Math or History right now.")
